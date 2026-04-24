@@ -1,0 +1,39 @@
+body {
+  background : purple;
+}
+
+.blog-post-card {
+  background :  white;
+  border-radius : 50px;
+  width : 300px;
+  margin : 0 auto;
+  text-align : center;
+}
+
+.post-img {
+  width : 300px;
+  border-radius : 30px;
+}
+
+.post-content {
+  padding : 40px;
+
+}
+
+.post-title, .post-excerpt {
+  padding : auto;
+  color : purple;
+}
+
+.read-more {
+  color : yellow;
+  background : black;
+  margin : 20px;
+  padding : 10px;
+  border-radius : 25px;
+  display : inline-block;
+}
+
+.read-more:hover {
+  background-color : green;
+}
